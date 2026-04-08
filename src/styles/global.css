@@ -1,0 +1,5 @@
+/* Global stylesheet entry point.
+   Import reset, Tailwind, and any future theme or token files here once the design system is defined. */
+
+@import "./reset.css";
+@import "tailwindcss";

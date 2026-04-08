@@ -1,0 +1,14 @@
+---
+import { firm } from "../config/firm";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ThankYouPage from "../features/thank-you/components/ThankYouPage.astro";
+import { thankYouContent } from "../config/thank-you";
+---
+
+<BaseLayout
+	title={`${thankYouContent.seo.title} | ${firm.companyName}`}
+	description={thankYouContent.seo.description}
+	noIndex={true}
+>
+	<ThankYouPage />
+</BaseLayout>
